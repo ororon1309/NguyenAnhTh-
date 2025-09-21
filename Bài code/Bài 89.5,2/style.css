@@ -1,0 +1,13 @@
+.box {
+  background-color: rgb(70, 70, 134);
+  width: 30%;
+  border: 1px solid rgb(255, 255, 255);
+}
+
+.container {
+  display: flex;
+  background-color: cyan;
+  /* flex-wrap: wrap; */
+  /* flex-direction: row-reverse; */
+  flex-flow: wrap row-reverse;
+}
